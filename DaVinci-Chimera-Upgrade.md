@@ -11,3 +11,10 @@ I'll list changes by tab and line number.
 Configuration.h
 line #'s
 380,483,484,1051,1103,1985
+
+UI.CPP
+line#'s 
+4865, 4877
+
+Printer.cpp
+Lines 267-298  Honestly can't remember what I changed in this section as it was a lot of trial and error but changed and added several lines in that section
